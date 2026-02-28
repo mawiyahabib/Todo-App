@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Todo</h1>
+      <p class="subtitle">A small list to keep your day on track.</p>
+    </header>
+
+    <form class="todo-form" id="todoForm">
+      <input
+        id="todoInput"
+        class="todo-input"
+        type="text"
+        placeholder="Add a new task..."
+        autocomplete="off"
+        maxlength="80"
+      />
+      <button class="add-btn" type="submit">Add</button>
+    </form>
+
+    <section class="controls">
+      <div class="filters" role="tablist" aria-label="Todo filters">
+        <button class="filter active" data-filter="all" type="button">All</button>
+        <button class="filter" data-filter="active" type="button">Active</button>
+        <button class="filter" data-filter="done" type="button">Done</button>
+      </div>
+
+      <button class="clear-btn" id="clearCompleted" type="button">
+        Clear completed
+      </button>
+    </section>
+
+    <ul class="todo-list" id="todoList" aria-label="Todo list"></ul>
+
+    <footer class="footer">
+      <span id="itemsLeft">0 items left</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
